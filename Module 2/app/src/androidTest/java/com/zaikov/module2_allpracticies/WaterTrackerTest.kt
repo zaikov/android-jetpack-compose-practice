@@ -26,10 +26,10 @@ class WaterTrackerTest{
         composeTestRule.onNodeWithText("+250 мл").assertIsDisplayed()
 
         composeTestRule.onNodeWithText("+250 мл").performClick()
-        composeTestRule.onNodeWithText("+250 мл").assertIsDisplayed()
+        composeTestRule.onNodeWithText("250 мл").assertIsDisplayed()
 
         composeTestRule.onNodeWithText("+250 мл").performClick()
-        composeTestRule.onNodeWithText("+250 мл").assertIsDisplayed()
+        composeTestRule.onNodeWithText("500 мл").assertIsDisplayed()
     }
 
     //тест 2: проверка завершения дня
